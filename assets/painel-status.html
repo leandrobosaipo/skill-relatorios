@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITULO}}</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8ebf2;font:16px/1.5 system-ui,sans-serif;color:#172044}main{max-width:980px;margin:24px auto;background:white;padding:28px;box-shadow:0 8px 32px #18245020}header,aside{background:#151c53;color:white;padding:24px;border-radius:8px}h1{color:#ff8a24;margin:0;font-size:36px}h2{font-size:22px;margin:24px 0 10px}.cards,.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.card{padding:18px;border-radius:8px;color:white;background:#287e71}.card:nth-child(2){background:#b9550b}.card:nth-child(3){background:#3833a1}.big{font-size:30px;font-weight:750;display:block}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:9px;border:1px solid #aab7df}th{background:#a4b3df}tr:nth-child(even){background:#eef1fa}.notes{grid-template-columns:1fr 1fr}.notes aside{padding:18px}.notes h3{margin:0;color:#ffac60}small{color:#66708a}@media(max-width:600px){main{margin:0;padding:12px}.cards,.notes{grid-template-columns:1fr}td,th{padding:5px}}
+</style>
+<main>
+<header><div>{{PROJETO}}</div><h1>{{TITULO}}</h1><div>{{CONTEXTO}}</div></header>
+<div class="cards">
+<div class="card"><span class="big">{{INDICADOR_1}}</span>{{ROTULO_1}}</div>
+<div class="card"><span class="big">{{INDICADOR_2}}</span>{{ROTULO_2}}</div>
+<div class="card"><span class="big">{{INDICADOR_3}}</span>{{ROTULO_3}}</div>
+</div>
+<h2>Linha do tempo</h2>
+<table><tr><th>Marco</th><th>Estado</th><th>Resultado</th></tr>
+{{LINHAS_DOS_MARCOS}}
+</table>
+<div class="notes"><aside><h3>Último ciclo</h3>{{ULTIMO_CICLO}}</aside><aside><h3>Próximos passos</h3>{{PENDENCIAS}}</aside></div>
+<small>{{DATA_E_FONTES}}</small>
+</main></html>
