@@ -13,7 +13,7 @@ description: Cria e atualiza relatórios de andamento, publicação, projetos e 
 
 ## Relatório completo
 
-Use `assets/relatorio-completo.html` quando o usuário pedir uma atualização completa ou combinar modelos. Reúna visão executiva, marcos horizontais, evolução vertical, prontidão técnica e Go / No Go. Faça cada seção responder a uma pergunta diferente. Termine com próxima ação e fontes. Use detalhes expansíveis para evidências técnicas. Ofereça os modelos individuais quando o usuário quiser uma visão específica.
+Use `assets/relatorio-completo.html` quando o usuário pedir uma atualização completa ou combinar modelos. Entregue um único documento com cinco páginas detalhadas, uma para cada modelo. Preserve a apresentação e o conteúdo próprio de cada modelo. Inclua navegação entre páginas e quebras para impressão. Desenvolva cada página com as evidências disponíveis, próximas ações e fontes. Evite resumir cada modelo em um cartão. Ofereça os modelos individuais quando o usuário quiser uma visão específica.
 
 ## Apresentação
 

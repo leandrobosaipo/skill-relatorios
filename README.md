@@ -55,7 +55,7 @@ Exemplo de pedido `$relatorios avalie se a publicação está pronta para avanç
 
 ### 6. Relatório completo
 
-Reúne painel, marcos horizontais, evolução vertical, prontidão técnica e decisão Go / No Go. Recomendado para acompanhar a meta inteira.
+Reúne cinco páginas dedicadas ao painel, marcos horizontais, evolução vertical, prontidão técnica e decisão Go / No Go. O documento inclui navegação e quebras para impressão.
 
 ![Prévia do relatório completo](previews/relatorio-completo.png)
 
