@@ -11,6 +11,7 @@ Peça “gere um relatório do projeto” ou use `$relatorios` para indicar a sk
 | Project Milestone Timeline Infographic | Comparar marcos em barras horizontais | $relatorios mostre os marcos em barras |
 | DevOps Release Readiness Dashboard | Conferir testes, infraestrutura e impedimentos da publicação | $relatorios mostre a prontidão técnica da versão |
 | Go / No Go | Avaliar se é possível avançar com a entrega | $relatorios gere a decisão Go / No Go da publicação |
+| Relatório completo | Acompanhar a meta com todas as visões integradas | $relatorios atualize a janela principal em relatório completo |
 
 Para conhecer as opções, pergunte “Quais modelos de relatório estão disponíveis?”. Para trocar, diga “Refaça como linha do tempo”. Para incluir outro, envie uma referência e diga “Adicione este modelo à skill de relatórios”.
 
@@ -52,7 +53,16 @@ Compare evidências favoráveis e impedimentos. A decisão indica o que precisa 
 
 Exemplo de pedido `$relatorios avalie se a publicação está pronta para avançar`.
 
+### 6. Relatório completo
+
+Reúne painel, marcos horizontais, evolução vertical, prontidão técnica e decisão Go / No Go. Recomendado para acompanhar a meta inteira.
+
+![Prévia do relatório completo](previews/relatorio-completo.png)
+
+Exemplo de pedido `$relatorios atualize a janela principal em relatório completo`.
+
 As imagens usam dados fictícios para demonstrar o layout.
+
 
 ## Instalação
 

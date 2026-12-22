@@ -20,9 +20,13 @@ Arquivo `assets/devops-release-readiness.html`. Use para mostrar prontidão de u
 
 Arquivo `assets/go-no-go.html`. Use para avaliar se uma entrega pode avançar. Preencha evidências favoráveis, impedimentos e condições para aprovação. Identifique a decisão oficial quando existir. Na ausência dela, rotule o resultado como recomendação.
 
+## Relatório completo
+
+Arquivo `assets/relatorio-completo.html`. Combina Painel de status, Evolução da linha do tempo, Project Milestone Timeline, DevOps Release Readiness e Go / No Go. Use para acompanhar uma meta do resumo aos detalhes técnicos. Evite repetir a mesma explicação em todas as seções.
+
 ## Como escolher
 
-Ofereça os cinco modelos quando não houver escolha. Use Painel de status para visão rápida, Evolução da linha do tempo para decisões em ordem, Project Milestone Timeline para comparar marcos, DevOps Release Readiness Dashboard para prontidão técnica e Go / No Go para decidir se a entrega pode avançar.
+Ofereça os seis modelos quando não houver escolha. Use Painel de status para visão rápida, Evolução da linha do tempo para decisões em ordem, Project Milestone Timeline para comparar marcos, DevOps Release Readiness Dashboard para prontidão técnica, Go / No Go para decidir se a entrega pode avançar e Relatório completo para combinar as visões.
 
 ## Adicionar modelos
 

@@ -11,6 +11,10 @@ description: Cria e atualiza relatórios de andamento, publicação, projetos e 
 4. Entregue o relatório visual em HTML autocontido quando couber, com link para o arquivo. Resuma no chat o status e as ações seguintes. Respeite o formato explicitamente solicitado pelo usuário.
 5. Ao adicionar um modelo, atualize o arquivo em `assets/`, o catálogo em `references/modelos.md`, a tabela de escolha e o print em `README.md` e `previews/`, além destas instruções. Confira que nomes e links coincidem. Preserve modelos anteriores e use dados fictícios nos prints públicos. Publique quando autorizado.
 
+## Relatório completo
+
+Use `assets/relatorio-completo.html` quando o usuário pedir uma atualização completa ou combinar modelos. Reúna visão executiva, marcos horizontais, evolução vertical, prontidão técnica e Go / No Go. Faça cada seção responder a uma pergunta diferente. Termine com próxima ação e fontes. Use detalhes expansíveis para evidências técnicas. Ofereça os modelos individuais quando o usuário quiser uma visão específica.
+
 ## Apresentação
 
 Para avaliar uma decisão de avançar, use `assets/go-no-go.html`. Apresente evidências favoráveis, impedimentos e condições para avançar. Identifique se a decisão é oficial ou uma recomendação baseada nas provas.

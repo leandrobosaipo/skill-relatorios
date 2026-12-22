@@ -1,0 +1,16 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITULO}}</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9eef5;color:#21324c;font:16px/1.5 system-ui,sans-serif}main{max-width:1200px;margin:auto;background:white;padding:28px}header{background:#123469;color:white;padding:26px;border-radius:14px}h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:5px 0}h2{color:#173d78;margin:24px 0 10px;font-size:24px}h3{margin:0 0 8px;color:#173d78}small,footer{color:#53657d}header small{color:#d1e4ff}.metrics,.grid,.decision{display:grid;gap:12px;margin:14px 0}.metrics{grid-template-columns:repeat(4,1fr)}.grid,.decision{grid-template-columns:1fr 1fr}.tile{background:#f6f8fc;border:1px solid #d6e0ed;border-radius:12px;padding:16px}.metric b{display:block;color:#215ab9;font-size:25px}.metric span{color:#52627a}.line{border-left:3px solid #a9bddc;margin-left:12px;padding:0 0 14px 20px;position:relative}.line:before{content:"";position:absolute;left:-8px;top:5px;background:#365fd3;border-radius:50%;width:13px;height:13px}.line b{display:block}.barrow{display:grid;grid-template-columns:minmax(100px,32%) 1fr;gap:8px;align-items:center;margin:10px 0}.track{background:#e5ebf4;border-radius:20px;overflow:hidden}.bar{padding:8px 12px;background:#3161c8;color:white;border-radius:20px;font-size:13px}.go{background:#e3f4eb;border-left:5px solid #16845e}.nogo{background:#fce9e9;border-left:5px solid #b72d3e}.decision .tile{padding:18px}.decision .go h3{color:#076344}.decision .nogo h3{color:#922236}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px;text-align:left;border-bottom:1px solid #dce4f0}th{background:#e6edff}details{background:#f1f4f9;padding:14px;border-radius:10px;margin:14px 0}summary{cursor:pointer;font-weight:bold}footer{font-size:12px;margin-top:20px}.next{background:#173d78;color:white;padding:18px;border-radius:12px;margin-top:16px}@media(max-width:700px){main{padding:12px}.metrics{grid-template-columns:1fr 1fr}.grid,.decision{grid-template-columns:1fr}}
+</style>
+<main>
+<header><small>{{CONTEXTO}}</small><h1>{{TITULO}}</h1><div>{{RESUMO}}</div></header>
+<section><h2>Visão executiva</h2><div class="metrics">{{INDICADORES}}</div>{{STATUS}}</section>
+<section><h2>Marcos até a entrega</h2><div class="tile">{{MARCOS}}</div></section>
+<div class="grid"><section class="tile"><h3>Evolução recente</h3>{{EVOLUCAO}}</section>
+<section class="tile"><h3>Prontidão técnica</h3>{{TECNICO}}</section></div>
+<section><h2>Decisão de avanço</h2>{{DECISAO}}<div class="decision"><div class="tile go"><h3>✓ Evidências favoráveis</h3>{{FAVORAVEIS}}</div><div class="tile nogo"><h3>× Impedimentos</h3>{{IMPEDIMENTOS}}</div></div></section>
+<section class="next"><b>Próxima ação</b><div>{{PROXIMO_PASSO}}</div></section>
+<details><summary>Fontes e detalhes técnicos</summary>{{DETALHES}}</details>
+<footer>{{DATA_E_FONTES}}</footer>
+</main></html>
