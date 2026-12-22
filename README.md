@@ -11,6 +11,22 @@ Peça “gere um relatório do projeto” ou use `$relatorios` para indicar a sk
 
 Para conhecer as opções, pergunte “Quais modelos de relatório estão disponíveis?”. Para trocar, diga “Refaça como linha do tempo”. Para incluir outro, envie uma referência e diga “Adicione este modelo à skill de relatórios”.
 
+## Prévia dos modelos
+
+### 1. Painel de status
+
+Veja rapidamente o estado atual, os indicadores e as pendências.
+
+![Prévia do painel de status](previews/painel-status.png)
+
+### 2. Evolução da linha do tempo
+
+Acompanhe decisões, correções e próximos marcos em sequência vertical.
+
+![Prévia da evolução da linha do tempo](previews/evolucao-timeline.png)
+
+As imagens usam dados fictícios para demonstrar o layout.
+
 ## Instalação
 
 Copie a pasta da skill para `~/.codex/skills/relatorios` no ambiente Codex. Reabra a sessão se a skill ainda não aparecer.
