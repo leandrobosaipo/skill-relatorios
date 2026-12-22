@@ -13,4 +13,6 @@ description: Cria e atualiza relatórios de andamento, publicação, projetos e 
 
 ## Apresentação
 
+Para avaliar uma decisão de avançar, use `assets/go-no-go.html`. Apresente evidências favoráveis, impedimentos e condições para avançar. Identifique se a decisão é oficial ou uma recomendação baseada nas provas.
+
 Use português simples, boa leitura em celular, contraste suficiente e rótulos de status além das cores. Identifique limitações e fontes. Mantenha dados privados fora de exemplos públicos.

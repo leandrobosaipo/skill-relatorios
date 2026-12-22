@@ -10,6 +10,7 @@ Peça “gere um relatório do projeto” ou use `$relatorios` para indicar a sk
 | Evolução da linha do tempo | Mostrar como o projeto avançou e quais decisões ocorreram | $relatorios mostre a evolução da implantação |
 | Project Milestone Timeline Infographic | Comparar marcos em barras horizontais | $relatorios mostre os marcos em barras |
 | DevOps Release Readiness Dashboard | Conferir testes, infraestrutura e impedimentos da publicação | $relatorios mostre a prontidão técnica da versão |
+| Go / No Go | Avaliar se é possível avançar com a entrega | $relatorios gere a decisão Go / No Go da publicação |
 
 Para conhecer as opções, pergunte “Quais modelos de relatório estão disponíveis?”. Para trocar, diga “Refaça como linha do tempo”. Para incluir outro, envie uma referência e diga “Adicione este modelo à skill de relatórios”.
 
@@ -42,6 +43,14 @@ Visão técnica da prontidão para publicar, com indicadores, testes, infraestru
 ![Prévia do dashboard DevOps](previews/devops-release-readiness.png)
 
 Exemplo de pedido `$relatorios mostre a prontidão técnica da publicação`.
+
+### 5. Go / No Go
+
+Compare evidências favoráveis e impedimentos. A decisão indica o que precisa acontecer para avançar.
+
+![Prévia Go / No Go](previews/go-no-go.png)
+
+Exemplo de pedido `$relatorios avalie se a publicação está pronta para avançar`.
 
 As imagens usam dados fictícios para demonstrar o layout.
 

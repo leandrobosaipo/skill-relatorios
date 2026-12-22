@@ -16,9 +16,13 @@ Arquivo `assets/project-milestone-timeline.html`. Use para comparar marcos em ba
 
 Arquivo `assets/devops-release-readiness.html`. Use para mostrar prontidão de uma versão, testes, infraestrutura, riscos e marcos. Preencha os cartões e blocos com evidências. Use barras apenas quando houver medida e denominador conhecidos. Para dados ausentes, escreva “sem medição”. O relatório pode incluir tabelas de testes e gráficos de séries quando houver histórico comparável.
 
+## Go / No Go
+
+Arquivo `assets/go-no-go.html`. Use para avaliar se uma entrega pode avançar. Preencha evidências favoráveis, impedimentos e condições para aprovação. Identifique a decisão oficial quando existir. Na ausência dela, rotule o resultado como recomendação.
+
 ## Como escolher
 
-Ofereça os quatro modelos quando não houver escolha. Recomende Painel de status para visão rápida, Evolução da linha do tempo para decisões em ordem, Project Milestone Timeline para comparar marcos e DevOps Release Readiness Dashboard para conferir a prontidão técnica da publicação.
+Ofereça os cinco modelos quando não houver escolha. Use Painel de status para visão rápida, Evolução da linha do tempo para decisões em ordem, Project Milestone Timeline para comparar marcos, DevOps Release Readiness Dashboard para prontidão técnica e Go / No Go para decidir se a entrega pode avançar.
 
 ## Adicionar modelos
 
