@@ -10,6 +10,10 @@ Arquivo `assets/evolucao-timeline.html`. Indicado para contar a evolução de um
 
 ## Como escolher
 
+## Project Milestone Timeline Infographic
+
+Arquivo `assets/project-milestone-timeline.html`. Use para comparar marcos em barras horizontais coloridas. Cada linha usa `row`, `label`, `track` e `bar`. Ajuste largura e posição das barras conforme datas verificadas. Sem datas, use marcos de largura uniforme com rótulos de estado e identifique a escala como sequência de etapas. A classe `active` destaca andamento e `future` indica pendência.
+
 Ofereça os dois modelos quando não houver escolha. Recomende Painel de status para uma visão rápida do estado atual. Recomende Evolução da linha do tempo para explicar como o projeto chegou ao estado atual e o que vem depois.
 
 ## Adicionar modelos

@@ -25,6 +25,14 @@ Acompanhe decisões, correções e próximos marcos em sequência vertical.
 
 ![Prévia da evolução da linha do tempo](previews/evolucao-timeline.png)
 
+### 3. Project Milestone Timeline Infographic
+
+Compare marcos em barras horizontais. Use datas verificadas para posicionar barras quando houver cronograma disponível. Sem datas, use estados e sequência.
+
+![Prévia dos marcos horizontais](previews/project-milestone-timeline.png)
+
+Exemplo de pedido `$relatorios mostre os marcos do projeto em barras horizontais`.
+
 As imagens usam dados fictícios para demonstrar o layout.
 
 ## Instalação

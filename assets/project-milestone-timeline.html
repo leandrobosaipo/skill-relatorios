@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITULO}}</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f5;color:#263a41;font:16px/1.5 system-ui,sans-serif}main{max-width:1240px;margin:24px auto;background:#fff;padding:32px;border-radius:16px}header{text-align:center;padding:12px 0 24px}h1{font:700 clamp(28px,5vw,54px)/1.1 Georgia,serif;margin:8px 0}small{color:#526771}.axis,.row{display:grid;grid-template-columns:minmax(145px,24%) 1fr;gap:14px;align-items:center}.axis{font-size:12px;color:#526771;border-bottom:1px solid #b8c4ca;padding-bottom:8px}.row{padding:12px 0;border-bottom:1px solid #e2e8ec}.label b{font-size:21px;color:#137c83;margin-right:8px}.track{height:44px;background:#e6e9ec;border-radius:28px;position:relative;overflow:hidden}.bar{height:100%;border-radius:28px;background:linear-gradient(110deg,#087f83,#0d9d88);color:white;padding:10px 16px;font-size:14px;font-weight:700;white-space:nowrap}.active .bar{background:linear-gradient(110deg,#a34b00,#ad5a0b)}.future .bar{background:linear-gradient(110deg,#536780,#41536e)}.bar.blue{background:linear-gradient(110deg,#176ab1,#5549a3)}.bar.purple{background:linear-gradient(110deg,#a3337c,#7842a4)}.bar.teal{background:linear-gradient(110deg,#007f9e,#006b88)}.bar.red{background:linear-gradient(110deg,#b94526,#bd2949)}.note{margin-top:20px;padding:16px;background:#eaf0ff;border-radius:12px}footer{margin-top:16px;font-size:13px;color:#526771}@media(max-width:600px){main{margin:0;padding:12px}.axis,.row{grid-template-columns:110px 1fr;gap:6px}.label{font-size:13px}.bar{font-size:11px;padding:12px 7px}}
+</style>
+<main><header><small>{{PROJETO}}</small><h1>{{TITULO}}</h1><div>{{CONTEXTO}}</div></header>
+<div class="axis"><b>Marco</b><span>{{ESCALA}}</span></div>
+{{MARCOS}}
+<section class="note"><b>Próximo passo</b><div>{{PROXIMO_PASSO}}</div></section>
+<footer>{{DATA_E_FONTES}}</footer></main></html>
