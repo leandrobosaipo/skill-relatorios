@@ -55,7 +55,7 @@ Exemplo de pedido `$relatorios avalie se a publicação está pronta para avanç
 
 ### 6. Relatório completo
 
-Reúne cinco páginas dedicadas ao painel, marcos horizontais, evolução vertical, prontidão técnica e decisão Go / No Go. O documento inclui navegação e quebras para impressão.
+Reúne cinco páginas dedicadas ao painel, marcos horizontais, evolução vertical, prontidão técnica e decisão Go / No Go. Cada página conserva o desenho e as cores do template original. O documento inclui navegação.
 
 ![Prévia do relatório completo](previews/relatorio-completo.png)
 

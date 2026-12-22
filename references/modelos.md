@@ -22,7 +22,7 @@ Arquivo `assets/go-no-go.html`. Use para avaliar se uma entrega pode avançar. P
 
 ## Relatório completo
 
-Arquivo `assets/relatorio-completo.html`. Entrega um documento com cinco páginas dedicadas a Painel de status, Evolução da linha do tempo, Project Milestone Timeline, DevOps Release Readiness e Go / No Go. A navegação abre cada página e a impressão usa quebras de página. Desenvolva cada modelo com detalhes próprios.
+Arquivo `assets/relatorio-completo.html`. Entrega um documento com cinco páginas dedicadas a Painel de status, Evolução da linha do tempo, Project Milestone Timeline, DevOps Release Readiness e Go / No Go. Cada página mantém seu CSS original. Preencha os templates e use `scripts/combinar.py --help` para reuni-los em um HTML navegável.
 
 ## Como escolher
 
