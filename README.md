@@ -8,6 +8,8 @@ Peça “gere um relatório do projeto” ou use `$relatorios` para indicar a sk
 |---|---|---|
 | Painel de status | Ver o estado atual e as pendências | $relatorios gere um painel de status da publicação |
 | Evolução da linha do tempo | Mostrar como o projeto avançou e quais decisões ocorreram | $relatorios mostre a evolução da implantação |
+| Project Milestone Timeline Infographic | Comparar marcos em barras horizontais | $relatorios mostre os marcos em barras |
+| DevOps Release Readiness Dashboard | Conferir testes, infraestrutura e impedimentos da publicação | $relatorios mostre a prontidão técnica da versão |
 
 Para conhecer as opções, pergunte “Quais modelos de relatório estão disponíveis?”. Para trocar, diga “Refaça como linha do tempo”. Para incluir outro, envie uma referência e diga “Adicione este modelo à skill de relatórios”.
 
@@ -32,6 +34,14 @@ Compare marcos em barras horizontais. Use datas verificadas para posicionar barr
 ![Prévia dos marcos horizontais](previews/project-milestone-timeline.png)
 
 Exemplo de pedido `$relatorios mostre os marcos do projeto em barras horizontais`.
+
+### 4. DevOps Release Readiness Dashboard
+
+Visão técnica da prontidão para publicar, com indicadores, testes, infraestrutura, riscos e próximos marcos.
+
+![Prévia do dashboard DevOps](previews/devops-release-readiness.png)
+
+Exemplo de pedido `$relatorios mostre a prontidão técnica da publicação`.
 
 As imagens usam dados fictícios para demonstrar o layout.
 

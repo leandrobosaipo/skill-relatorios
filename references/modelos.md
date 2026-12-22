@@ -8,13 +8,17 @@ Arquivo `assets/painel-status.html`. Indicado para publicação, projetos e acom
 
 Arquivo `assets/evolucao-timeline.html`. Indicado para contar a evolução de um projeto, decisões, falhas, correções e entregas em ordem. Usa linha vertical, cartões alternados, cores de estado e próximos marcos. Repita os blocos `event` conforme a quantidade de marcos. Ajuste as classes `wait` e `future` para andamento e pendência. Numere os marcos ou use datas comprovadas.
 
-## Como escolher
-
 ## Project Milestone Timeline Infographic
 
 Arquivo `assets/project-milestone-timeline.html`. Use para comparar marcos em barras horizontais coloridas. Cada linha usa `row`, `label`, `track` e `bar`. Ajuste largura e posição das barras conforme datas verificadas. Sem datas, use marcos de largura uniforme com rótulos de estado e identifique a escala como sequência de etapas. A classe `active` destaca andamento e `future` indica pendência.
 
-Ofereça os dois modelos quando não houver escolha. Recomende Painel de status para uma visão rápida do estado atual. Recomende Evolução da linha do tempo para explicar como o projeto chegou ao estado atual e o que vem depois.
+## DevOps Release Readiness Dashboard
+
+Arquivo `assets/devops-release-readiness.html`. Use para mostrar prontidão de uma versão, testes, infraestrutura, riscos e marcos. Preencha os cartões e blocos com evidências. Use barras apenas quando houver medida e denominador conhecidos. Para dados ausentes, escreva “sem medição”. O relatório pode incluir tabelas de testes e gráficos de séries quando houver histórico comparável.
+
+## Como escolher
+
+Ofereça os quatro modelos quando não houver escolha. Recomende Painel de status para visão rápida, Evolução da linha do tempo para decisões em ordem, Project Milestone Timeline para comparar marcos e DevOps Release Readiness Dashboard para conferir a prontidão técnica da publicação.
 
 ## Adicionar modelos
 
